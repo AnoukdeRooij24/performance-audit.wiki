@@ -17,7 +17,7 @@
 * **Ensure text remains visible during webfont load** - zorg ervoor dat de tekst (in een fallback lettertype) leesbaar is als het font nog niet is ingeladen.
 * **Efficiently encode images** - zorg dat je afbeeldingen geoptimaliseerd zijn zodat ze sneller inladen.
 
-## Voor Desktop:
+## Voor desktop:
 ![image](https://github.com/user-attachments/assets/8663d003-f02e-4264-a5ec-0ae8dd55e061)
 ### Overeenkomsten in Diagnostics:
 * Largest Contentful Paint element
@@ -51,4 +51,9 @@
 ![image](https://github.com/user-attachments/assets/c6ce86f4-d6e7-4694-b962-ae68bc55758d)
 * De diagnostics zijn het zelfde als bij de monile test van PageSpeed.
 
+# WebPageTest
+Ik heb deze test op verschillende apparaten geprobeerd, maar het werd steeds geblokkeerd.
+![image](https://github.com/user-attachments/assets/310e3c62-5c85-46a8-9f2e-10e45b990bf0)
+Dit is de Waterfall View die ik kreeg, waar geen data in staat.
+![image](https://github.com/user-attachments/assets/c9313444-02bb-4c0f-98db-8c93c7437e53)
 
