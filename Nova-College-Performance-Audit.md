@@ -53,7 +53,7 @@
 
 # WebPageTest
 Ik heb deze test op verschillende apparaten geprobeerd, maar het werd steeds geblokkeerd.
-![image](https://github.com/user-attachments/assets/310e3c62-5c85-46a8-9f2e-10e45b990bf0)
-Dit is de Waterfall View die ik kreeg, waar geen data in staat.
+![image](https://github.com/user-attachments/assets/310e3c62-5c85-46a8-9f2e-10e45b990bf0)   
+Dit is de Waterfall View die ik kreeg, waar geen data in staat.    
 ![image](https://github.com/user-attachments/assets/c9313444-02bb-4c0f-98db-8c93c7437e53)
 
